@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adicionar itens</title>
+</head>
+<style>
+    body{
+        color: rgb(134, 17, 134);
+        font-size: large;
+
+    }
+   
+    ul{
+        color: rgb(0, 0, 0);
+        margin-bottom: 8%;
+     
+    }
+    button{
+        background-color: rgb(108, 142, 233);
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgb(83, 41, 199);
+
+    }
+    
+    
+
+</style>
+<body>
+    <h1>lista de compras</h1>
+
+    <input id="item"/>
+    <button onclick="adicionaritens()">Adicionar item</button>
+    
+
+    <ul id="lista">
+        <li>feijão</li>
+        <li>arroz</li>
+        <li>macarrão</li>
+    </ul>
+
+    <script>
+         
+      
+
+        function adicionaritens(){
+            let lista = document.getElementById("lista")
+            let item = document.getElementById("item")
+
+            if(item.value !== ""){
+                let li = document.createElement("li")
+                li.textContent = item.value
+
+                lista.appendChild(li)
+             
+            }else{
+                alert("digite o nome do produto antes de digitar!")
+            }
+        
+        }
+       
+        
+    </script>
+</body>
+</html>
